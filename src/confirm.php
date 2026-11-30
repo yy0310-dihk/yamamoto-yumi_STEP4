@@ -13,7 +13,7 @@
         <!-- PHP -->
         <?php
         if($_SERVER["REQUEST_METHOD"] === "POST"){
-            $username = $_POST["username"];
+            $name = $_POST["name"];
             $age = $_POST["age"];
             $phone = $_POST["phone"];
             $email = $_POST["email"];
@@ -22,7 +22,7 @@
             $gender = $_POST["gender"];
 
         //バリエーション
-        if (!preg_match('/^[\p{Hiragana}\p{Katakana}\p{Han}\p{Latin}]+$/u', $username)){
+        if (!preg_match('/^[\p{Hiragana}\p{Katakana}\p{Han}\p{Latin}]+$/u', $name)){
             echo "<p>名前はひらがな、カタカナ、漢字、英字のみ使用できます。</p>";
         } elseif (!preg_match('/^(0|[1-9][0-9]?|1[0-4][0-9]|150)$/', $age)){
             echo "<p>年齢は0から150の間で入力してください。</p>";
@@ -41,7 +41,7 @@
             ]; 
             $genderText = $genderLabels[$gender] ?? $gender;
 
-            echo "<p>名前：" . htmlspecialchars($username,ENT_QUOTES,"UTF-8") . "</p>";
+            echo "<p>名前：" . htmlspecialchars($name,ENT_QUOTES,"UTF-8") . "</p>";
             echo "<p>年齢：" . htmlspecialchars($age,ENT_QUOTES,"UTF-8") . "</p>";
             echo "<p>電話番号：" . htmlspecialchars($phone,ENT_QUOTES,"UTF-8") . "</p>";
             echo "<p>メールアドレス：" . htmlspecialchars($email,ENT_QUOTES,"UTF-8") . "</p>";
