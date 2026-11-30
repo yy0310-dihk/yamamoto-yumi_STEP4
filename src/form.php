@@ -14,8 +14,8 @@
         <form action="confirm.php" method="post">
 
             <!-- 名前　-->
-            <label for="username">名前：</label>
-            <input type="text" id="username" name="username" required><br><br>
+            <label for="name">名前：</label>
+            <input type="text" id="name" name="name" required><br><br>
 
             <!-- 年齢 -->
             <label for="age">年齢：</label>
